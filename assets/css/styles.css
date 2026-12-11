@@ -1157,8 +1157,9 @@ p {
 }
 
 .split-feature__media img {
+  display: block;
   width: 100%;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
 }
 
